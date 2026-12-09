@@ -1,0 +1,6 @@
+{
+  "plugin.onecloudru-dns.name": "1cloud.ru",
+  "plugin.onecloudru-dns.description": "ACME DNS-01 via 1cloud.ru.",
+  "plugin.onecloudru-dns.access.token": "API token",
+  "plugin.onecloudru-dns.config.httpTimeout": "API request timeout in seconds"
+}

@@ -1,0 +1,6 @@
+{
+  "plugin.onecloudru-dns.name": "1cloud.ru",
+  "plugin.onecloudru-dns.description": "通过 1cloud.ru 完成 ACME DNS-01 验证。",
+  "plugin.onecloudru-dns.access.token": "令牌",
+  "plugin.onecloudru-dns.config.httpTimeout": "HTTP 超时"
+}
